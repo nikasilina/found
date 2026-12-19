@@ -1,0 +1,275 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Found — платформа для&nbsp;поиска, исследования и&nbsp;покупки винтажных вещей.">
+  <title>Found — винтажные вещи</title>
+  <link rel="icon" type="image/svg+xml" href="assets/favicon.svg">
+  <link rel="stylesheet" href="style.css">
+  <script src="route.js" defer></script>
+  <script src="find.js" defer></script>
+  <script src="passports.js" defer></script>
+  <script src="footer.js" defer></script>
+  <script src="faq.js" defer></script>
+</head>
+<body>
+  <svg width="0" height="0" aria-hidden="true" style="position:absolute">
+    <defs>
+      <filter id="found-ink-tone" color-interpolation-filters="sRGB">
+        <feComponentTransfer>
+          <feFuncR type="table" tableValues="0.172549 0.25 0.5 0.75 1"/>
+          <feFuncG type="table" tableValues="0.172549 0.25 0.5 0.75 1"/>
+          <feFuncB type="table" tableValues="0.172549 0.25 0.5 0.75 1"/>
+        </feComponentTransfer>
+      </filter>
+    </defs>
+  </svg>
+  <header class="site-header">
+    <a class="brand" href="./" aria-label="Found — главная">
+      <img src="assets/favicon.svg" width="61" height="61" alt="">
+    </a>
+    <nav aria-label="Навигация">
+      <a href="#about">о&nbsp;нас</a>
+      <a href="#find">каталог</a>
+      <a href="#contacts">контакты</a>
+    </nav>
+  </header>
+  <main>
+    <div class="sidebar-track"></div>
+    <div class="hero">
+      <section class="intro" aria-labelledby="title">
+        <div class="intro-copy">
+          <h1 id="title" aria-label="Found">
+            <svg class="found-outline" viewBox="0 0 531 153" aria-hidden="true" focusable="false">
+              <path style="--key: 0" d="M121.068 42.7297H109.581C108.815 37.982 107.82 33.7703 106.595 30.0946C105.523 26.2658 103.991 22.973 102 20.2162C99.0901 16.2342 95.3378 13.5541 90.7432 12.1757C88.446 11.5631 83.3919 11.2568 75.5811 11.2568H50.5405V66.6216H60.8784C68.2297 66.6216 73.1306 65.3964 75.5811 62.946C78.1847 60.4955 79.4865 55.7478 79.4865 48.7027V44.3378H91.4324V102.23H79.4865V96.946C79.4865 93.2703 79.1802 90.2072 78.5676 87.7568C78.1081 85.3063 77.1126 83.3919 75.5811 82.0135C74.2027 80.482 72.2883 79.4099 69.8378 78.7973C67.5405 78.1847 64.5541 77.8784 60.8784 77.8784H50.5405V110.959C50.5405 125.815 51.2297 134.698 52.6081 137.608V137.378C53.9865 139.523 58.4279 140.595 65.9324 140.595H73.973V152.081H0V140.595H7.58108C15.0856 140.595 19.4505 139.599 20.6757 137.608C22.0541 134.698 22.7432 125.815 22.7432 110.959V39.5135C22.7432 25.2703 22.1306 16.9234 20.9054 14.473V14.7027C19.8333 13.018 18.1486 11.946 15.8514 11.4865C15.3919 11.3333 14.3198 11.2568 12.6351 11.2568H0.689189V0H119.23L121.068 42.7297Z"/>
+              <path style="--key: 1" d="M136.404 106.824C136.404 129.95 144.674 141.514 161.215 141.514C169.944 141.514 176.224 138.527 180.052 132.554C184.034 126.581 186.025 118.005 186.025 106.824C186.025 81.2477 177.755 68.4595 161.215 68.4595C144.674 68.4595 136.404 81.2477 136.404 106.824ZM112.742 106.135C112.742 92.0451 117.336 80.4054 126.525 71.2162C135.868 61.8739 147.431 57.2027 161.215 57.2027C174.998 57.2027 186.561 61.8739 195.904 71.2162C205.246 80.5586 209.917 92.1982 209.917 106.135C209.917 118.694 205.323 129.568 196.134 138.757C186.791 147.793 175.152 152.311 161.215 152.311C147.431 152.311 135.791 147.793 126.296 138.757C117.26 129.568 112.742 118.694 112.742 106.135Z"/>
+              <path style="--key: 2" d="M306.19 115.784C306.19 127.883 306.497 134.315 307.109 135.081C308.334 137.225 311.269 141.054 315.864 141.054V152.081L292.866 152.194H289.65C287.199 148.365 285.591 144.347 284.825 138.527C276.249 148.176 265.681 153 253.123 153C246.537 153 240.564 151.239 235.204 147.716C229.997 144.194 226.627 139.752 225.096 134.392V134.622C224.33 132.784 223.794 130.486 223.488 127.73C223.334 124.973 223.258 121.833 223.258 118.311V90.5135C223.258 79.1802 222.875 72.7477 222.109 71.2162C220.884 69.3784 217.897 68.4595 213.15 68.4595H208.555V57.2027H245.082V119C245.082 126.505 246.078 131.788 248.069 134.851C250.06 137.761 253.735 139.216 259.096 139.216C266.294 139.216 272.726 135.847 278.393 129.108H278.163C281.226 125.279 282.988 122.063 283.447 119.459C284.213 117.162 284.596 113.41 284.596 108.203V90.5135C284.596 79.027 284.136 72.5946 283.217 71.2162C282.298 69.3784 279.388 68.4595 274.488 68.4595H268.974V57.2027H306.19V115.784Z"/>
+              <path style="--key: 3" d="M348.715 55.5906L349.175 60.8744V60.1852C349.481 61.4104 349.711 62.7122 349.864 64.0906C350.17 65.4689 350.477 67.0005 350.783 68.6852C359.666 59.9554 369.697 55.5906 380.878 55.5906C395.121 55.5906 404.31 61.2572 408.445 72.5906V72.3608C409.977 76.3428 410.742 79.9419 410.742 83.1581V119.919C410.742 130.333 411.049 136.459 411.661 138.297C413.04 140.135 415.95 141.054 420.391 141.054H424.756V152.081H374.905V141.054H380.188C384.017 141.054 386.544 140.441 387.769 139.216C389.148 137.838 389.837 135.005 389.837 130.716V83.6176C389.837 73.6626 384.936 68.6852 375.134 68.6852C366.558 68.6852 358.67 73.8924 351.472 84.3068V119.919C351.472 125.279 351.472 129.491 351.472 132.554C351.625 135.464 351.855 137.302 352.161 138.068C352.927 138.833 353.999 139.523 355.378 140.135C356.909 140.748 358.747 141.054 360.891 141.054H365.486V152.081H315.864V141.054H320.688C324.517 141.054 327.044 140.441 328.269 139.216C329.495 137.838 330.107 135.005 330.107 130.716V92.8068C330.107 81.3203 329.648 74.7347 328.729 73.05C328.269 72.1311 325.589 71.6716 320.688 71.6716H315.864V60.6446C321.224 60.032 325.896 59.4194 329.878 58.8068C333.859 58.1942 337.152 57.505 339.756 56.7392H339.526L342.053 55.5906H348.715Z"/>
+              <path style="--key: 4" d="M495.597 80.4054C487.02 73.5135 478.903 70.0676 471.246 70.0676C455.011 70.0676 446.894 81.937 446.894 105.676C446.894 115.477 449.038 123.671 453.327 130.257C457.768 136.689 463.894 139.905 471.705 139.905C475.993 139.905 480.205 138.757 484.34 136.459C488.629 134.162 492.381 131.099 495.597 127.27V80.4054ZM495.597 39.5135C495.597 28.1802 495.291 21.9009 494.678 20.6757C493.759 18.991 490.926 18.1487 486.178 18.1487H480.894V7.12163C491.921 6.81532 502.029 5.36037 511.219 2.75676H516.962V117.392C516.962 129.185 517.268 135.464 517.881 136.23C518.647 137.914 521.48 138.757 526.381 138.757H530.975V149.554L526.381 149.784C521.939 149.784 517.345 150.014 512.597 150.473C508.002 150.932 503.331 151.775 498.584 153C497.665 148.559 496.975 144.577 496.516 141.054C486.867 148.559 476.912 152.311 466.651 152.311C460.831 152.311 455.471 151.239 450.57 149.095C445.822 146.797 441.228 143.428 436.786 138.986C427.903 129.644 423.462 118.617 423.462 105.905C423.462 92.1216 427.674 80.5586 436.097 71.2162C444.827 61.8739 455.701 57.2027 468.719 57.2027C478.674 57.2027 487.633 60.1892 495.597 66.1622V39.5135Z"/>
+            </svg>
+          </h1>
+          <p>платформа для&nbsp;поиска, исследования и&nbsp;покупки винтажных вещей.</p>
+          <a class="cta" href="#about">узнать</a>
+        </div>
+      </section>
+      <section class="showcase" id="catalog" aria-label="Каталог">
+        <div class="collage">
+          <img class="collage-photo" src="assets/catalog.png" width="135" height="179" alt="Винтажная одежда на стуле">
+          <div class="collage-words" style="--start: 0s" aria-hidden="true">
+            <span class="caption archive"><span style="--key: 0">а</span><span style="--key: 1">р</span><span style="--key: 2">х</span><span style="--key: 3">и</span><span style="--key: 4">в</span></span>
+            <span class="caption vintage"><span style="--key: 2">в</span><span style="--key: 3">и</span><span style="--key: 4">н</span><span style="--key: 5">т</span><span style="--key: 6">а</span><span style="--key: 7">ж</span></span>
+            <span class="caption denim"><span style="--key: 4">д</span><span style="--key: 5">е</span><span style="--key: 6">н</span><span style="--key: 7">и</span><span style="--key: 8">м</span></span>
+            <span class="caption shoes"><span style="--key: 7">о</span><span style="--key: 8">б</span><span style="--key: 9">у</span><span style="--key: 10">в</span><span style="--key: 11">ь</span></span>
+            <span class="caption bag"><span style="--key: 9">с</span><span style="--key: 10">у</span><span style="--key: 11">м</span><span style="--key: 12">к</span><span style="--key: 13">а</span></span>
+            <span class="caption clothes"><span style="--key: 11">о</span><span style="--key: 12">д</span><span style="--key: 13">е</span><span style="--key: 14">ж</span><span style="--key: 15">д</span><span style="--key: 16">а</span></span>
+            <span class="caption outer-left"><span style="--key: 5">о</span><span style="--key: 6">б</span><span style="--key: 7">у</span><span style="--key: 8">в</span><span style="--key: 9">ь</span></span>
+            <span class="caption outer-top"><span style="--key: 8">а</span><span style="--key: 9">р</span><span style="--key: 10">х</span><span style="--key: 11">и</span><span style="--key: 12">в</span></span>
+            <span class="caption outer-right"><span style="--key: 11">д</span><span style="--key: 12">е</span><span style="--key: 13">н</span><span style="--key: 14">и</span><span style="--key: 15">м</span></span>
+            <span class="caption outer-bottom"><span style="--key: 14">в</span><span style="--key: 15">и</span><span style="--key: 16">н</span><span style="--key: 17">т</span><span style="--key: 18">а</span><span style="--key: 19">ж</span></span>
+          </div>
+          <div class="collage-words" style="--start: 4s" aria-hidden="true">
+            <span class="caption archive"><span style="--key: 0">э</span><span style="--key: 1">п</span><span style="--key: 2">о</span><span style="--key: 3">х</span><span style="--key: 4">а</span></span>
+            <span class="caption vintage"><span style="--key: 2">п</span><span style="--key: 3">а</span><span style="--key: 4">м</span><span style="--key: 5">я</span><span style="--key: 6">т</span><span style="--key: 7">ь</span></span>
+            <span class="caption denim"><span style="--key: 4">ш</span><span style="--key: 5">ё</span><span style="--key: 6">л</span><span style="--key: 7">к</span></span>
+            <span class="caption shoes"><span style="--key: 7">к</span><span style="--key: 8">р</span><span style="--key: 9">о</span><span style="--key: 10">й</span></span>
+            <span class="caption bag"><span style="--key: 9">с</span><span style="--key: 10">&nbsp;</span><span style="--key: 11">и</span><span style="--key: 12">с</span><span style="--key: 13">т</span><span style="--key: 14">о</span><span style="--key: 15">р</span><span style="--key: 16">и</span><span style="--key: 17">е</span><span style="--key: 18">й</span></span>
+            <span class="caption clothes"><span style="--key: 11">д</span><span style="--key: 12">е</span><span style="--key: 13">т</span><span style="--key: 14">а</span><span style="--key: 15">л</span><span style="--key: 16">и</span></span>
+            <span class="caption outer-left"><span style="--key: 5">с</span><span style="--key: 6">т</span><span style="--key: 7">и</span><span style="--key: 8">л</span><span style="--key: 9">ь</span></span>
+            <span class="caption outer-top"><span style="--key: 8">и</span><span style="--key: 9">с</span><span style="--key: 10">т</span><span style="--key: 11">о</span><span style="--key: 12">р</span><span style="--key: 13">и</span><span style="--key: 14">я</span></span>
+            <span class="caption outer-right"><span style="--key: 11">ш</span><span style="--key: 12">ё</span><span style="--key: 13">л</span><span style="--key: 14">к</span></span>
+            <span class="caption outer-bottom"><span style="--key: 14">н</span><span style="--key: 15">а</span><span style="--key: 16">х</span><span style="--key: 17">о</span><span style="--key: 18">д</span><span style="--key: 19">к</span><span style="--key: 20">а</span></span>
+          </div>
+          <div class="collage-words" style="--start: 8s" aria-hidden="true">
+            <span class="caption archive"><span style="--key: 0">р</span><span style="--key: 1">е</span><span style="--key: 2">д</span><span style="--key: 3">к</span><span style="--key: 4">и</span><span style="--key: 5">й</span></span>
+            <span class="caption vintage"><span style="--key: 2">п</span><span style="--key: 3">о</span><span style="--key: 4">ш</span><span style="--key: 5">и</span><span style="--key: 6">в</span></span>
+            <span class="caption denim"><span style="--key: 4">к</span><span style="--key: 5">о</span><span style="--key: 6">ж</span><span style="--key: 7">а</span></span>
+            <span class="caption shoes"><span style="--key: 7">ш</span><span style="--key: 8">в</span><span style="--key: 9">ы</span></span>
+            <span class="caption bag"><span style="--key: 9">в</span><span style="--key: 10">н</span><span style="--key: 11">е</span><span style="--key: 12">&nbsp;</span><span style="--key: 13">в</span><span style="--key: 14">р</span><span style="--key: 15">е</span><span style="--key: 16">м</span><span style="--key: 17">е</span><span style="--key: 18">н</span><span style="--key: 19">и</span></span>
+            <span class="caption clothes"><span style="--key: 11">ф</span><span style="--key: 12">а</span><span style="--key: 13">к</span><span style="--key: 14">т</span><span style="--key: 15">у</span><span style="--key: 16">р</span><span style="--key: 17">а</span></span>
+            <span class="caption outer-left"><span style="--key: 5">к</span><span style="--key: 6">о</span><span style="--key: 7">ж</span><span style="--key: 8">а</span></span>
+            <span class="caption outer-top"><span style="--key: 8">д</span><span style="--key: 9">е</span><span style="--key: 10">т</span><span style="--key: 11">а</span><span style="--key: 12">л</span><span style="--key: 13">и</span></span>
+            <span class="caption outer-right"><span style="--key: 11">п</span><span style="--key: 12">о</span><span style="--key: 13">ш</span><span style="--key: 14">и</span><span style="--key: 15">в</span></span>
+            <span class="caption outer-bottom"><span style="--key: 14">ф</span><span style="--key: 15">а</span><span style="--key: 16">к</span><span style="--key: 17">т</span><span style="--key: 18">у</span><span style="--key: 19">р</span><span style="--key: 20">а</span></span>
+          </div>
+          <div class="collage-words" style="--start: 12s" aria-hidden="true">
+            <span class="caption archive"><span style="--key: 0">р</span><span style="--key: 1">е</span><span style="--key: 2">т</span><span style="--key: 3">р</span><span style="--key: 4">о</span></span>
+            <span class="caption vintage"><span style="--key: 2">а</span><span style="--key: 3">р</span><span style="--key: 4">х</span><span style="--key: 5">и</span><span style="--key: 6">в</span></span>
+            <span class="caption denim"><span style="--key: 4">л</span><span style="--key: 5">ё</span><span style="--key: 6">н</span></span>
+            <span class="caption shoes"><span style="--key: 7">с</span><span style="--key: 8">т</span><span style="--key: 9">и</span><span style="--key: 10">л</span><span style="--key: 11">ь</span></span>
+            <span class="caption bag"><span style="--key: 9">в</span><span style="--key: 10">т</span><span style="--key: 11">о</span><span style="--key: 12">р</span><span style="--key: 13">а</span><span style="--key: 14">я</span><span style="--key: 15">&nbsp;</span><span style="--key: 16">ж</span><span style="--key: 17">и</span><span style="--key: 18">з</span><span style="--key: 19">н</span><span style="--key: 20">ь</span></span>
+            <span class="caption clothes"><span style="--key: 11">п</span><span style="--key: 12">а</span><span style="--key: 13">т</span><span style="--key: 14">и</span><span style="--key: 15">н</span><span style="--key: 16">а</span></span>
+            <span class="caption outer-left"><span style="--key: 5">л</span><span style="--key: 6">ё</span><span style="--key: 7">н</span></span>
+            <span class="caption outer-top"><span style="--key: 8">п</span><span style="--key: 9">а</span><span style="--key: 10">м</span><span style="--key: 11">я</span><span style="--key: 12">т</span><span style="--key: 13">ь</span></span>
+            <span class="caption outer-right"><span style="--key: 11">р</span><span style="--key: 12">е</span><span style="--key: 13">т</span><span style="--key: 14">р</span><span style="--key: 15">о</span></span>
+            <span class="caption outer-bottom"><span style="--key: 14">п</span><span style="--key: 15">а</span><span style="--key: 16">т</span><span style="--key: 17">и</span><span style="--key: 18">н</span><span style="--key: 19">а</span></span>
+          </div>
+        </div>
+      </section>
+    </div>
+    <section class="about" id="about" aria-labelledby="about-title">
+      <div class="about-copy">
+        <h2 id="about-title" aria-label="Винтаж — это больше, чем покупка">
+          <span class="headline-line" aria-hidden="true"><span class="headline-letter" style="--key: 0">В</span><span class="headline-letter" style="--key: 1">и</span><span class="headline-letter" style="--key: 2">н</span><span class="headline-letter" style="--key: 3">т</span><span class="headline-letter" style="--key: 4">а</span><span class="headline-letter" style="--key: 5">ж</span><span class="headline-letter" style="--key: 6">&nbsp;</span><span class="headline-letter" style="--key: 7">—</span></span>
+          <span class="headline-line" aria-hidden="true"><span class="headline-letter" style="--key: 8">э</span><span class="headline-letter" style="--key: 9">т</span><span class="headline-letter" style="--key: 10">о</span><span class="headline-letter" style="--key: 11">&nbsp;</span><span class="headline-letter" style="--key: 12">б</span><span class="headline-letter" style="--key: 13">о</span><span class="headline-letter" style="--key: 14">л</span><span class="headline-letter" style="--key: 15">ь</span><span class="headline-letter" style="--key: 16">ш</span><span class="headline-letter" style="--key: 17">е</span><span class="headline-letter" style="--key: 18">,</span></span>
+          <span class="headline-line" aria-hidden="true"><span class="headline-letter" style="--key: 19">ч</span><span class="headline-letter" style="--key: 20">е</span><span class="headline-letter" style="--key: 21">м</span><span class="headline-letter" style="--key: 22">&nbsp;</span><span class="headline-letter" style="--key: 23">п</span><span class="headline-letter" style="--key: 24">о</span><span class="headline-letter" style="--key: 25">к</span><span class="headline-letter" style="--key: 26">у</span><span class="headline-letter" style="--key: 27">п</span><span class="headline-letter" style="--key: 28">к</span><span class="headline-letter" style="--key: 29">а</span></span>
+        </h2>
+        <p>Found объединяет всё, что нужно для&nbsp;поиска и&nbsp;изучения винтажных вещей. Находи интересные модели, узнавай их происхождение, ориентируйся в&nbsp;стоимости и&nbsp;принимай решение о&nbsp;покупке с&nbsp;большей уверенностью.</p>
+      </div>
+      <div class="about-route">
+        <svg class="route-line" viewBox="0 0 1123 1053" preserveAspectRatio="none" fill="none" aria-hidden="true">
+          <path pathLength="1" d="M4 0C27 26 70 48 86 110C87 144 129 149 124 173C115 193 133 198 131 224C133 251 158 270 186 286C199 296 196 252 208 365C210 385 287 366 350 378C368 378 356 405 380 382C395 364 410 416 439 374C461 345 473 318 489 324C512 336 583 346 601 323C649 256 711 152 738 144C760 135 764 225 789 225C829 247 936 312 1004 358C1021 390 1060 497 1041 528L991 615C963 636 756 658 752 715C749 743 637 742 604 762C588 768 620 782 565 846C548 865 606 905 631 902C658 901 695 877 770 867C789 864 816 880 900 885C984 891 1034 903 1065 968C1086 1003 1114 1036 1139 1066C1156 1086 1176 1108 1200 1134" stroke="currentColor" stroke-width="2" stroke-linecap="round" vector-effect="non-scaling-stroke"/>
+        </svg>
+        <img class="route-hanger" src="assets/route-hanger.svg" alt="" aria-hidden="true">
+        <ol class="route-steps">
+          <li><span class="step-number" aria-hidden="true"><span>1</span></span><span class="step-label" aria-label="найти"><span class="headline-letter" style="--key: 0" aria-hidden="true">н</span><span class="headline-letter" style="--key: 1" aria-hidden="true">а</span><span class="headline-letter" style="--key: 2" aria-hidden="true">й</span><span class="headline-letter" style="--key: 3" aria-hidden="true">т</span><span class="headline-letter" style="--key: 4" aria-hidden="true">и</span></span></li>
+          <li><span class="step-number" aria-hidden="true"><span>2</span></span><span class="step-label" aria-label="исследовать"><span class="headline-letter" style="--key: 0" aria-hidden="true">и</span><span class="headline-letter" style="--key: 1" aria-hidden="true">с</span><span class="headline-letter" style="--key: 2" aria-hidden="true">с</span><span class="headline-letter" style="--key: 3" aria-hidden="true">л</span><span class="headline-letter" style="--key: 4" aria-hidden="true">е</span><span class="headline-letter" style="--key: 5" aria-hidden="true">д</span><span class="headline-letter" style="--key: 6" aria-hidden="true">о</span><span class="headline-letter" style="--key: 7" aria-hidden="true">в</span><span class="headline-letter" style="--key: 8" aria-hidden="true">а</span><span class="headline-letter" style="--key: 9" aria-hidden="true">т</span><span class="headline-letter" style="--key: 10" aria-hidden="true">ь</span></span></li>
+          <li><span class="step-number" aria-hidden="true"><span>3</span></span><span class="step-label" aria-label="оценить"><span class="headline-letter" style="--key: 0" aria-hidden="true">о</span><span class="headline-letter" style="--key: 1" aria-hidden="true">ц</span><span class="headline-letter" style="--key: 2" aria-hidden="true">е</span><span class="headline-letter" style="--key: 3" aria-hidden="true">н</span><span class="headline-letter" style="--key: 4" aria-hidden="true">и</span><span class="headline-letter" style="--key: 5" aria-hidden="true">т</span><span class="headline-letter" style="--key: 6" aria-hidden="true">ь</span></span></li>
+          <li><span class="step-number" aria-hidden="true"><span>4</span></span><span class="step-label" aria-label="купить"><span class="headline-letter" style="--key: 0" aria-hidden="true">к</span><span class="headline-letter" style="--key: 1" aria-hidden="true">у</span><span class="headline-letter" style="--key: 2" aria-hidden="true">п</span><span class="headline-letter" style="--key: 3" aria-hidden="true">и</span><span class="headline-letter" style="--key: 4" aria-hidden="true">т</span><span class="headline-letter" style="--key: 5" aria-hidden="true">ь</span></span></li>
+        </ol>
+      </div>
+    </section>
+    <section class="find" id="find" aria-labelledby="find-title">
+      <h2 id="find-title" aria-label="Найди своё"><span class="headline-letter" style="--key: 0" aria-hidden="true">Н</span><span class="headline-letter" style="--key: 1" aria-hidden="true">а</span><span class="headline-letter" style="--key: 2" aria-hidden="true">й</span><span class="headline-letter" style="--key: 3" aria-hidden="true">д</span><span class="headline-letter" style="--key: 4" aria-hidden="true">и</span><span class="headline-letter" style="--key: 5" aria-hidden="true">&nbsp;</span><span class="headline-letter" style="--key: 6" aria-hidden="true">с</span><span class="headline-letter" style="--key: 7" aria-hidden="true">в</span><span class="headline-letter" style="--key: 8" aria-hidden="true">о</span><span class="headline-letter" style="--key: 9" aria-hidden="true">ё</span></h2>
+      <div class="wardrobe">
+        <div class="wardrobe-tile">
+          <button class="wardrobe-item" type="button" aria-label="GUESS Jeans — Classic Denim Micro Mini Skirt" data-card="assets/product-denim-skirt.png" style="--x: 13%; --y: 20%; --size: 17.1%">
+            <img src="assets/wardrobe-denim-skirt.png" alt="" draggable="false">
+          </button>
+          <button class="wardrobe-item" type="button" aria-label="Isabel Marant — Bekett" data-card="assets/product-sneakers.png" style="--x: 47%; --y: 11%; --size: 17.1%">
+            <img src="assets/wardrobe-sneakers.png" alt="" draggable="false">
+          </button>
+          <button class="wardrobe-item" type="button" aria-label="Vivienne Westwood — Argyle Orb Bowling Bag" data-card="assets/product-argyle-bag.png" style="--x: 73%; --y: 24%; --size: 17.1%">
+            <img src="assets/wardrobe-argyle-bag.png" alt="" draggable="false">
+          </button>
+          <button class="wardrobe-item" type="button" aria-label="Polo Ralph Lauren — Women’s V-Neck Long-Sleeve Tee" data-card="assets/product-longsleeve.png" style="--x: 40%; --y: 41%; --size: 18%">
+            <img src="assets/wardrobe-longsleeve.png" alt="" draggable="false">
+          </button>
+          <button class="wardrobe-item" type="button" aria-label="Chanel — Quilted CC Flap Shoulder Bag" data-card="assets/product-chanel-bag.png" style="--x: 19%; --y: 57%; --size: 18%">
+            <img src="assets/wardrobe-chanel-bag.png" alt="" draggable="false">
+          </button>
+          <button class="wardrobe-item" type="button" aria-label="Pretty Ballerinas — Lace Bow Ballet Flats" data-card="assets/product-flats.png" style="--x: 63%; --y: 63%; --size: 9.9%">
+            <img src="assets/wardrobe-flats.png" alt="" draggable="false">
+          </button>
+          <button class="wardrobe-item" type="button" aria-label="Abercrombie &amp; Fitch — Low-Rise Denim Micro Shorts" data-card="assets/product-denim-shorts.png" style="--x: 98%; --y: 47%; --size: 17.1%">
+            <img src="assets/wardrobe-denim-shorts.png" alt="" draggable="false">
+          </button>
+          <button class="wardrobe-item" type="button" aria-label="Victoria’s Secret PINK — Foldover Micro Yoga Shorts" data-card="assets/product-shorts.png" style="--x: 41%; --y: 82%; --size: 18.9%">
+            <img src="assets/wardrobe-shorts.png" alt="" draggable="false">
+          </button>
+          <button class="wardrobe-item" type="button" aria-label="Hollister — Sherpa-Lined Full-Zip Hoodie" data-card="assets/product-hoodie.png" style="--x: 85%; --y: 83%; --size: 17.1%">
+            <img src="assets/wardrobe-hoodie.png" alt="" draggable="false">
+          </button>
+          <button class="wardrobe-item" type="button" aria-label="Abercrombie &amp; Fitch — Embroidered Logo Baby Tee" data-card="assets/product-tshirt.png" style="--x: 6%; --y: 95%; --size: 15.3%">
+            <img src="assets/wardrobe-tshirt.png" alt="" draggable="false">
+          </button>
+        </div>
+      </div>
+    </section>
+    <div class="passport-backdrop">
+      <div class="passport-backdrop-photo" aria-hidden="true"></div>
+      <section class="passports" id="passports" aria-labelledby="passports-title">
+        <div class="passports-frame">
+          <div class="passports-copy">
+            <h2 id="passports-title" aria-label="Не просто находка"><span class="headline-letter" style="--key: 0" aria-hidden="true">Н</span><span class="headline-letter" style="--key: 1" aria-hidden="true">е</span><span class="headline-letter" style="--key: 2" aria-hidden="true">&nbsp;</span><span class="headline-letter" style="--key: 3" aria-hidden="true">п</span><span class="headline-letter" style="--key: 4" aria-hidden="true">р</span><span class="headline-letter" style="--key: 5" aria-hidden="true">о</span><span class="headline-letter" style="--key: 6" aria-hidden="true">с</span><span class="headline-letter" style="--key: 7" aria-hidden="true">т</span><span class="headline-letter" style="--key: 8" aria-hidden="true">о</span><span class="headline-letter" style="--key: 9" aria-hidden="true">&nbsp;</span><span class="headline-letter" style="--key: 10" aria-hidden="true">н</span><span class="headline-letter" style="--key: 11" aria-hidden="true">а</span><span class="headline-letter" style="--key: 12" aria-hidden="true">х</span><span class="headline-letter" style="--key: 13" aria-hidden="true">о</span><span class="headline-letter" style="--key: 14" aria-hidden="true">д</span><span class="headline-letter" style="--key: 15" aria-hidden="true">к</span><span class="headline-letter" style="--key: 16" aria-hidden="true">а</span></h2>
+            <div class="passport-descriptions">
+              <p>Found помогает разобраться в&nbsp;предмете ещё до&nbsp;покупки. Изучай модель, период выпуска, происхождение, ориентировочную стоимость и&nbsp;признаки подлинности в&nbsp;одной карточке.</p>
+              <p aria-hidden="true">Сохраняй понравившиеся вещи в&nbsp;личные подборки, сравнивай находки и&nbsp;возвращайся к&nbsp;ним в&nbsp;любое время.</p>
+            </div>
+          </div>
+          <div class="passport-gallery" tabindex="0" role="region" aria-label="Паспорта вещей. Используй стрелки влево и вправо для просмотра.">
+            <div class="passport-page"><div class="passport-sheet"><img src="assets/passport-1.svg" width="471" height="655" alt="Паспорт вещи: сумка Miu Miu"></div></div>
+            <div class="passport-page"><div class="passport-sheet"><img src="assets/passport-2.svg" width="471" height="655" alt="Паспорт вещи: шорты Abercrombie &amp; Fitch"></div></div>
+            <div class="passport-page">
+              <div class="passport-sheet">
+                <img src="assets/passport-3.svg" width="471" height="655" alt="Паспорт вещи: балетки Chanel Classic Two-Tone">
+                <div class="passport-stickers" aria-hidden="true"><span style="--x: 6.369427%; --y: 4.351145%"></span><span style="--x: 93.842887%; --y: 45.572519%"></span><span style="--x: 93.842887%; --y: 60.687023%"></span><span style="--x: 6.369427%; --y: 77.480916%"></span><span style="--x: 84.288747%; --y: 95.343511%"></span><span style="--x: 72.186837%; --y: 4.351145%"></span><span style="--x: 6.369427%; --y: 66.335878%"></span></div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+      <section class="faq" id="faq" aria-labelledby="faq-title">
+        <h2 id="faq-title" aria-label="FAQ"><span class="headline-letter" style="--key: 0" aria-hidden="true">F</span><span class="headline-letter" style="--key: 1" aria-hidden="true">A</span><span class="headline-letter" style="--key: 2" aria-hidden="true">Q</span></h2>
+        <div class="faq-stickers" aria-hidden="true">
+          <span class="faq-drop" style="--x: 22%; --y: 10%"><i></i></span>
+          <span class="faq-drop" style="--x: 89%; --y: 86%"><i></i></span>
+          <span class="faq-drop" style="--x: 87%; --y: 42%"><i></i></span>
+          <span class="faq-drop" style="--x: 22%; --y: 80%"><i></i></span>
+          <span class="faq-drop" style="--x: 63%; --y: 88%"><i></i></span>
+          <span class="faq-drop" style="--x: 73%; --y: 8%"><i></i></span>
+          <span class="faq-drop" style="--x: 9%; --y: 64%"><i></i></span>
+          <span class="faq-pink" style="--x: 68%; --y: 13%"><i></i></span>
+          <span class="faq-pink" style="--x: 87%; --y: 26%"><i></i></span>
+          <span class="faq-pink" style="--x: 6%; --y: 55%"><i></i></span>
+          <span class="faq-pink" style="--x: 53%; --y: 92%"><i></i></span>
+        </div>
+        <div class="faq-questions">
+          <details>
+            <summary>Нужно ли регистрироваться, чтобы пользоваться Found?</summary>
+            <div class="faq-answer"><p>Каталог доступен без регистрации. Аккаунт нужен, чтобы сохранять находки, создавать подборки и&nbsp;выставлять вещи на&nbsp;продажу.</p></div>
+          </details>
+          <details>
+            <summary>Как происходит покупка вещи?</summary>
+            <div class="faq-answer"><p>Выбери вещь, изучи информацию о&nbsp;ней и&nbsp;перейди к&nbsp;оформлению. Условия оплаты и&nbsp;доставки будут видны до&nbsp;подтверждения заказа.</p></div>
+          </details>
+          <details>
+            <summary>Проверяет ли Found подлинность вещей?</summary>
+            <div class="faq-answer"><p>Found описывает модели, материалы и&nbsp;детали, которые помогают оценить подлинность. Это не&nbsp;гарантирует, что каждый товар прошёл профессиональную аутентификацию.</p></div>
+          </details>
+          <details>
+            <summary>Платное ли приложение Found?</summary>
+            <div class="faq-answer"><p>Условия бесплатного доступа, дополнительных функций и&nbsp;возможных комиссий опубликуем перед запуском платформы.</p></div>
+          </details>
+        </div>
+      </section>
+    </div>
+    <section class="signup" id="early-access" aria-labelledby="signup-title">
+      <div class="signup-copy">
+        <h2 id="signup-title" aria-label="Будь среди первых"><span class="headline-letter" style="--key: 0" aria-hidden="true">Б</span><span class="headline-letter" style="--key: 1" aria-hidden="true">у</span><span class="headline-letter" style="--key: 2" aria-hidden="true">д</span><span class="headline-letter" style="--key: 3" aria-hidden="true">ь</span><span class="headline-letter" style="--key: 4" aria-hidden="true">&nbsp;</span><span class="headline-letter" style="--key: 5" aria-hidden="true">с</span><span class="headline-letter" style="--key: 6" aria-hidden="true">р</span><span class="headline-letter" style="--key: 7" aria-hidden="true">е</span><span class="headline-letter" style="--key: 8" aria-hidden="true">д</span><span class="headline-letter" style="--key: 9" aria-hidden="true">и</span><span class="headline-letter" style="--key: 10" aria-hidden="true">&nbsp;</span><span class="headline-letter" style="--key: 11" aria-hidden="true">п</span><span class="headline-letter" style="--key: 12" aria-hidden="true">е</span><span class="headline-letter" style="--key: 13" aria-hidden="true">р</span><span class="headline-letter" style="--key: 14" aria-hidden="true">в</span><span class="headline-letter" style="--key: 15" aria-hidden="true">ы</span><span class="headline-letter" style="--key: 16" aria-hidden="true">х</span></h2>
+        <p>Found скоро появится. Оставь свои данные, чтобы первой узнать о&nbsp;запуске платформы и&nbsp;получить ранний доступ к&nbsp;приложению.</p>
+      </div>
+      <form class="signup-form">
+        <input name="name" aria-label="Ваше имя" placeholder="Ваше имя" autocomplete="name" required maxlength="120">
+        <input name="email" type="email" aria-label="Электронная почта" placeholder="Электронная почта" autocomplete="email" required maxlength="254">
+        <div class="signup-privacy">
+          <label class="signup-consent">
+            <input type="checkbox" name="consent" required>
+            <span>Я даю <a href="consent.html">согласие на&nbsp;обработку персональных данных</a></span>
+          </label>
+          <a class="signup-policy" href="privacy.html">Политика конфиденциальности</a>
+        </div>
+        <button type="submit" disabled>Хочу в&nbsp;Found</button>
+        <p class="signup-status" role="status"></p>
+        <button class="signup-delete" type="button" hidden>Удалить сохранённые данные</button>
+      </form>
+      <div class="footer-image">
+      <svg class="footer-year" viewBox="0 0 1000 300" role="img" aria-label="© 2026">
+        <text x="500" y="278" text-anchor="middle" textLength="920" lengthAdjust="spacingAndGlyphs"><tspan style="--key: 0">©</tspan><tspan style="--key: 1">2</tspan><tspan style="--key: 2">0</tspan><tspan style="--key: 3">2</tspan><tspan style="--key: 4">6</tspan></text>
+      </svg>
+      </div>
+    </section>
+  </main>
+  <dialog class="wardrobe-card" aria-label="Карточка товара">
+    <form method="dialog">
+      <button class="wardrobe-card-close" aria-label="Закрыть карточку">×</button>
+    </form>
+    <img alt="">
+  </dialog>
+  <footer class="site-footer" id="contacts" aria-label="Контакты Found">
+    <div class="footer-top">
+      <a class="brand" href="#" aria-label="Found — к началу страницы">
+        <img src="assets/footer-logo.png" width="1061" height="1061" alt="">
+      </a>
+      <div class="footer-links">
+        <div class="footer-socials"><a href="https://dzen.ru/id/6ad76fb0aafd634491b7b1b5" target="_blank" rel="noopener noreferrer">Дзен</a><span>TikTok</span></div>
+        <div class="footer-navigation">
+          <a href="#find">Каталог</a>
+          <a class="footer-policy" href="privacy.html">Политика конфиденциальности</a>
+        </div>
+        <span class="footer-phone">+7 900 00 55 55</span>
+      </div>
+    </div>
+  </footer>
+</body>
+</html>
