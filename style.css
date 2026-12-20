@@ -1186,3 +1186,278 @@ a:focus-visible { outline: 2px solid currentColor; outline-offset: 5px; }
     cursor: url("assets/footer-cursor.svg") 1 1, pointer;
   }
 }
+
+.route-line-mobile { display: none; }
+
+.wardrobe-edge-bag { display: none; }
+
+@media (max-width: 740px) {
+  body { font-size: 12px; }
+  .site-header {
+    position: absolute;
+    min-height: 52px;
+    padding: 12px 5.5% 10px 3.5%;
+  }
+  .site-header:not(.is-docked) .brand, .site-header.is-docked .brand {
+    width: 26px;
+  }
+  .site-header nav {
+    width: 61%;
+    gap: 0.5rem;
+    font-size: 12px;
+  }
+
+  .hero { display: block; min-height: 0; }
+  .intro {
+    min-height: calc(100vw * 852 / 393);
+    padding: 0;
+    justify-items: center;
+    align-items: center;
+  }
+  .intro-copy {
+    width: 72%;
+    transform: none;
+  }
+  .intro-copy #title, .intro-copy .cta { width: 100%; }
+  .intro-copy p {
+    font-size: 12px;
+    line-height: 1.37;
+    text-wrap: pretty;
+    margin: 0 0 15px;
+  }
+  .cta { font-size: 12px; min-height: 42px; }
+  .showcase {
+    min-height: 100svh;
+    padding: 0;
+    background-position: center;
+  }
+  .collage { font-size: 15px; width: 6.7em; margin: 0; }
+  .outer-left { right: calc(100% + 2.6em); top: -6.5em; }
+  .outer-right { left: calc(100% + 1.4em); }
+
+  .about {
+    min-height: max(100svh, calc(100vw * 852 / 393));
+    height: auto;
+  }
+  .about-copy {
+    position: absolute;
+    z-index: 1;
+    top: 47.5%;
+    left: 50%;
+    width: 74%;
+    padding: 0;
+    transform: translate(-50%, -50%);
+    text-align: center;
+  }
+  .about h2, #find-title, .passports-copy h2, #faq-title, .signup-copy h2 {
+    font-size: 35px;
+    line-height: 1.08;
+  }
+  .about-copy p {
+    max-width: none;
+    margin: 15px 0 0;
+    font-size: 12px;
+    line-height: 1.37;
+    text-align: center;
+    text-wrap: balance;
+  }
+  .about-route { position: absolute; inset: 0; min-height: 0; }
+  .route-line { display: none; }
+  .route-line-mobile { display: block; margin: 0; }
+  .route-hanger { width: 30px; margin: 0; }
+  .route-steps { font-size: 18px; }
+  .route-steps li { gap: 0.65em; }
+  .route-steps li:nth-child(1) { top: 9.5%; left: 9%; }
+  .route-steps li:nth-child(2) { top: 26%; left: 66.5%; right: auto; }
+  .route-steps li:nth-child(3) { top: 65%; left: 53.5%; right: auto; }
+  .route-steps li:nth-child(4) { top: 84%; left: 15.5%; right: auto; translate: 0; }
+  .route-steps .step-label, .route-steps li:nth-child(1) .step-label { font-size: 18px; }
+  .step-number { width: 33px; font-size: 21px; border-width: 1.5px; }
+
+  .find { min-height: max(100svh, calc(100vw * 852 / 393)); padding: 0; }
+  .wardrobe-tile { width: 145%; height: 125%; }
+  #find-title { z-index: 2; pointer-events: none; }
+  .wardrobe-item {
+    top: var(--mobile-y, var(--y));
+    left: var(--mobile-x, var(--x));
+    width: var(--mobile-size, var(--size));
+  }
+  .wardrobe-item[data-card$="denim-skirt.png"] { --mobile-x: -2.7586%; --mobile-y: 8.4000%; --mobile-size: 17.9310%; }
+  .wardrobe-item[data-card$="sneakers.png"] { --mobile-x: 31.7241%; --mobile-y: 7.2000%; --mobile-size: 21.3793%; }
+  .wardrobe-item[data-card$="argyle-bag.png"] { --mobile-x: 62.7586%; --mobile-y: 14.4000%; --mobile-size: 22.7586%; }
+  .wardrobe-item[data-card$="longsleeve.png"] { --mobile-x: 21.3793%; --mobile-y: 25.6000%; --mobile-size: 22.0690%; }
+  .wardrobe-item[data-card$="chanel-bag.png"] { --mobile-x: 44.1379%; --mobile-y: 61.6000%; --mobile-size: 22.7586%; }
+  .wardrobe-item[data-card$="flats.png"] { --mobile-x: 61.3793%; --mobile-y: 37.6000%; --mobile-size: 13.1034%; }
+  .wardrobe-item[data-card$="denim-shorts.png"] { --mobile-x: 65.5172%; --mobile-y: 74.4000%; --mobile-size: 20.0000%; }
+  .wardrobe-item[data-card$="/product-shorts.png"] { --mobile-x: 23.4483%; --mobile-y: 49.6000%; --mobile-size: 26.2069%; }
+  .wardrobe-item[data-card$="hoodie.png"] { --mobile-x: 82.7586%; --mobile-y: 51.2000%; --mobile-size: 23.4483%; }
+  .wardrobe-item.wardrobe-edge-bag {
+    display: block;
+    --mobile-x: -2.069%;
+    --mobile-y: 36%;
+    --mobile-size: 22.759%;
+  }
+  .wardrobe-item[data-card$="tshirt.png"] { --mobile-x: 8.2759%; --mobile-y: 75.2000%; --mobile-size: 20.6897%; }
+
+  .passports-frame {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr);
+    grid-template-rows: max(100svh, calc(100vw * 852 / 393)) calc(100vw * 640 / 393);
+    min-height: auto;
+  }
+  .passports-frame::before {
+    content: "";
+    grid-area: 1 / 1;
+    background: linear-gradient(#f2efe8b3, #f2efe8b3),
+      url("assets/faqphoto.png") center / cover no-repeat;
+  }
+  .passports-copy { display: contents; }
+  .passports-copy h2 {
+    grid-area: 1 / 1;
+    place-self: center;
+    max-width: 90%;
+    z-index: 1;
+    text-align: center;
+  }
+  .passport-gallery {
+    grid-area: 2 / 1;
+    height: 100%;
+    align-self: stretch;
+    min-height: 0;
+    touch-action: pan-x pan-y;
+  }
+  .passport-page { padding: 0 16px; }
+  .passport-sheet { width: min(72%, 66vw); }
+  .passport-descriptions {
+    position: absolute;
+    width: 1px;
+    height: 1px;
+    overflow: hidden;
+    clip-path: inset(50%);
+    margin: 0;
+    pointer-events: none;
+  }
+  .passport-descriptions p { font-size: 12px; line-height: 1.37; text-align: left; }
+  .passport-backdrop-photo { display: none; }
+  .faq {
+    min-height: max(100svh, calc(100vw * 852 / 393));
+    padding: calc(100vw * 0.46) 8% 3rem;
+    align-content: start;
+    background: linear-gradient(#daedfbd0, #daedfbd0),
+      url("assets/faqphoto.png") center / cover no-repeat;
+  }
+  .faq::before { display: none; }
+  #faq-title { margin-bottom: 30px; text-align: center; }
+  .faq-questions { gap: 18px; }
+  .faq-questions summary { min-height: 60px; padding: 14px 36px 14px 15px; font-size: 12px; }
+  .faq-questions details p { font-size: 12px; padding: 0 15px 14px; }
+  .faq-stickers > span { width: 36px; }
+
+  .signup {
+    min-height: calc(100vw * 852 / 393);
+    padding: 3rem 0 1.5rem;
+    gap: 1rem;
+    grid-template-rows: auto 1fr auto;
+  }
+  .signup-copy { width: 82%; margin: 0 auto; }
+  .signup-copy p { font-size: 12px; line-height: 1.37; }
+  .signup-form { width: 82%; gap: 16px; font-size: 12px; padding: 0.5rem 0; }
+  .signup-privacy { font-size: 12px; }
+  .signup-form button { margin-top: 0; }
+  .footer-top { min-height: 200px; padding: 1.75rem 6%; }
+  .footer-links { font-size: 12px; }
+  .footer-top .brand { width: 48px; }
+}
+
+.passport-mobile-controls { display: none; }
+@media (max-width: 740px) {
+  .passport-mobile-controls {
+    display: flex;
+    grid-area: 2 / 1;
+    align-self: end;
+    justify-self: center;
+    align-items: center;
+    gap: 18px;
+    z-index: 2;
+    margin-bottom: 32px;
+    color: var(--ink);
+  }
+  .passport-mobile-controls button {
+    display: grid;
+    place-items: center;
+    width: 40px;
+    height: 40px;
+    padding: 0;
+    border: 0;
+    background: transparent;
+    color: inherit;
+  }
+  .passport-mobile-controls button span {
+    display: block;
+    width: 12px;
+    aspect-ratio: 1;
+    border: solid var(--ink);
+    border-width: 0 2px 2px 0;
+  }
+  .passport-prev span { rotate: 135deg; }
+  .passport-next span { rotate: -45deg; }
+  .passport-mobile-controls button:disabled { opacity: 0.4; }
+  .passport-count { font-size: 12px; }
+}
+
+@media (max-width: 740px) {
+  .intro-copy, .signup-copy {
+    width: 74%;
+    margin-inline: auto;
+  }
+  .intro-copy p, .signup-copy p {
+    width: 100%;
+    max-width: none;
+    text-align: left;
+    text-wrap: pretty;
+    letter-spacing: 0;
+  }
+  .about-copy, .signup-copy {
+    text-align: center;
+  }
+  :is(#about-title, #find-title, #passports-title, #faq-title, #signup-title) {
+    justify-self: center;
+    width: max-content;
+    max-width: 100%;
+    margin-inline: auto;
+    text-align: center;
+  }
+  .about-copy p {
+    margin-inline: auto;
+    text-wrap: balance;
+  }
+  .faq-questions summary {
+    padding-inline: 37px;
+    text-align: center;
+  }
+  .faq-questions summary::after { right: 15px; }
+  .faq-questions details p { text-align: center; }
+  .signup-form, .signup-privacy { text-align: center; }
+  .signup-consent { justify-content: center; text-align: left; }
+  .signup-policy { margin-left: 0; }
+  .footer-links { align-items: start; text-align: left; }
+}
+
+@media (max-width: 740px) {
+  .intro-copy p {
+    width: calc(100% + 12px);
+    text-wrap: wrap;
+    font-size: 15px;
+  }
+}
+
+@media (max-width: 740px) {
+  .signup-copy p {
+    text-align: center;
+    text-wrap: balance;
+  }
+}
+
+@media (max-width: 740px) {
+  .signup-copy { translate: 0 60px; }
+}

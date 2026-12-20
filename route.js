@@ -1,14 +1,17 @@
 const route = document.querySelector('.about-route');
-const line = route.querySelector('.route-line');
-const path = line.querySelector('path');
+const desktopRoute = route.querySelector('.route-line:not(.route-line-mobile)');
+const mobileRoute = route.querySelector('.route-line-mobile');
+const phoneRoute = window.matchMedia('(max-width: 740px)');
 const hanger = route.querySelector('.route-hanger');
-const viewBox = line.viewBox.baseVal;
-const length = path.getTotalLength();
 const reducedMotion = window.matchMedia('(prefers-reduced-motion: reduce)');
 let frame = 0;
 
 function updateRoute() {
   frame = 0;
+  const line = phoneRoute.matches ? mobileRoute : desktopRoute;
+  const path = line.querySelector('path');
+  const viewBox = line.viewBox.baseVal;
+  const length = path.getTotalLength();
   if (reducedMotion.matches) {
     path.removeAttribute('style');
     hanger.removeAttribute('style');
@@ -53,6 +56,13 @@ if ('IntersectionObserver' in window) {
   aboutCopy.classList.add('is-waiting');
   route.classList.add('is-waiting');
   observer.observe(aboutCopy.querySelector('p'));
+  const routeObserver = new IntersectionObserver(([entry]) => {
+    if (!phoneRoute.matches || !entry.isIntersecting) return;
+    route.classList.replace('is-waiting', 'has-entered');
+    routeObserver.disconnect();
+  }, { threshold: 0.1 });
+  routeObserver.observe(route);
+
 }
 
 const siteHeader = document.querySelector('.site-header');
@@ -102,6 +112,9 @@ const passportScreen = document.querySelector('.passports');
 const passportSidebarCopy = passportScreen.querySelector('.passports-copy');
 const passportTitle = document.querySelector('#passports-title');
 const faqScreen = document.querySelector('.faq');
+const faqQuestions = faqScreen.querySelector('.faq-questions');
+const faqAuthenticity = faqQuestions.children[2];
+const faqPricing = faqQuestions.children[3];
 const faqBackdrop = document.querySelector('.passport-backdrop-photo');
 const faqTitle = document.querySelector('#faq-title');
 const signupScreen = document.querySelector('.signup');
@@ -137,9 +150,11 @@ function updateSidebarLayout() {
   if (sidebarMedia.matches) {
     sidebarTrack.append(sidebarPanel);
     sidebarPanel.append(signupCopy);
+    faqQuestions.insertBefore(faqAuthenticity, faqPricing);
   } else {
     firstScreen.prepend(sidebarPanel);
     signupScreen.prepend(signupCopy);
+    faqQuestions.insertBefore(faqPricing, faqAuthenticity);
   }
   alignSidebarDescriptions();
   scheduleSidebarUpdate();

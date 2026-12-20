@@ -6,6 +6,9 @@ const copy = document.querySelector('.passports-copy');
 const descriptions = copy.querySelector('.passport-descriptions');
 const [defaultDescription, collectionDescription] = descriptions.children;
 const lastPage = gallery.children.length - 1;
+const previousButton = passports.querySelector('.passport-prev');
+const nextButton = passports.querySelector('.passport-next');
+const passportCount = passports.querySelector('.passport-count');
 const reducedPassportMotion = window.matchMedia('(prefers-reduced-motion: reduce)');
 let updateFrame = 0;
 
@@ -14,7 +17,12 @@ function currentPassport() {
 }
 
 function updatePassportDescription() {
-  const showCollection = currentPassport() === lastPage;
+  const index = Math.max(0, Math.min(lastPage, currentPassport()));
+  previousButton.disabled = index === 0;
+  nextButton.disabled = index === lastPage;
+  const count = `${index + 1}/${lastPage + 1}`;
+  if (passportCount.textContent !== count) passportCount.textContent = count;
+  const showCollection = index === lastPage;
   if (descriptions.classList.contains('shows-collection') === showCollection) return;
 
   descriptions.classList.toggle('shows-collection', showCollection);
@@ -77,6 +85,11 @@ passports.addEventListener('wheel', (event) => {
   event.preventDefault();
   window.scrollBy({ top: delta * unit, behavior: 'instant' });
 }, { passive: false });
+
+previousButton.addEventListener('click', () => showPassport(Math.max(0, currentPassport() - 1)));
+nextButton.addEventListener('click', () => showPassport(Math.min(lastPage, currentPassport() + 1)));
+window.addEventListener('resize', updatePassportDescription);
+updatePassportDescription();
 
 gallery.addEventListener('keydown', (event) => {
   if (event.key !== 'ArrowLeft' && event.key !== 'ArrowRight') return;

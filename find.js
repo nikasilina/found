@@ -43,13 +43,13 @@
   }
 
   function panWardrobe(deltaX, deltaY) {
-    pendingX += deltaX / wardrobe.clientWidth;
-    pendingY += deltaY / wardrobe.clientHeight;
+    pendingX += deltaX / original.clientWidth;
+    pendingY += deltaY / original.clientHeight;
     if (!animationFrame) animationFrame = requestAnimationFrame(renderPan);
   }
 
   wardrobe.addEventListener('wheel', (event) => {
-    if (event.ctrlKey || !event.cancelable) return;
+    if (event.ctrlKey || !event.cancelable || window.innerWidth <= 740) return;
 
     const viewportHeight = document.documentElement.clientHeight;
     const bounds = wardrobe.getBoundingClientRect();
@@ -86,8 +86,8 @@
       dragged = true;
       wardrobe.setPointerCapture(event.pointerId);
     }
-    setPan((event.clientX - drag.x) / wardrobe.clientWidth,
-      (event.clientY - drag.y) / wardrobe.clientHeight);
+    setPan((event.clientX - drag.x) / original.clientWidth,
+      (event.clientY - drag.y) / original.clientHeight);
     drag.x = event.clientX;
     drag.y = event.clientY;
   });
