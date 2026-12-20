@@ -64,3 +64,22 @@ if ('IntersectionObserver' in window) {
     }
   });
 }
+
+{
+  const siteFooter = document.querySelector('.site-footer');
+  const themeColor = document.querySelector('meta[name="theme-color"]');
+  const mobileViewport = window.matchMedia('(max-width: 740px)');
+
+  function updateBrowserColor() {
+    const footerVisible = mobileViewport.matches
+      && siteFooter.getBoundingClientRect().top < window.innerHeight;
+    document.documentElement.classList.toggle('footer-is-visible', footerVisible);
+    const color = footerVisible ? '#2c2c2c' : '#f2efe8';
+    if (themeColor.content !== color) themeColor.content = color;
+  }
+
+  window.addEventListener('scroll', updateBrowserColor, { passive: true });
+  window.addEventListener('resize', updateBrowserColor);
+  window.addEventListener('pageshow', updateBrowserColor);
+  updateBrowserColor();
+}

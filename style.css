@@ -1302,7 +1302,7 @@ a:focus-visible { outline: 2px solid currentColor; outline-offset: 5px; }
   .passports-frame {
     display: grid;
     grid-template-columns: minmax(0, 1fr);
-    grid-template-rows: max(100svh, calc(100vw * 852 / 393)) calc(100vw * 640 / 393);
+    grid-template-rows: max(100svh, calc(100vw * 852 / 393)) calc(100vw * 852 / 393);
     min-height: auto;
   }
   .passports-frame::before {
@@ -1327,7 +1327,7 @@ a:focus-visible { outline: 2px solid currentColor; outline-offset: 5px; }
     touch-action: pan-x pan-y;
   }
   .passport-page { padding: 0 16px; }
-  .passport-sheet { width: min(72%, 66vw); }
+  .passport-sheet { width: min(100%, 84vw); }
   .passport-descriptions {
     position: absolute;
     width: 1px;
@@ -1460,4 +1460,17 @@ a:focus-visible { outline: 2px solid currentColor; outline-offset: 5px; }
 
 @media (max-width: 740px) {
   .signup-copy { translate: 0 60px; }
+}
+
+@media (max-width: 740px) {
+  html, body { background: var(--paper); }
+  html.footer-is-visible { background: var(--ink); }
+  .site-header { padding-top: calc(12px + env(safe-area-inset-top, 0px)); }
+  .footer-top { padding-bottom: calc(1.75rem + env(safe-area-inset-bottom, 0px)); }
+  .footer-top .brand { bottom: calc(1.65rem + env(safe-area-inset-bottom, 0px)); }
+  .footer-year {
+    width: 90%;
+    margin-inline: auto;
+    font-size: 310px;
+  }
 }
