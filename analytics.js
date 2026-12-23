@@ -39,6 +39,47 @@
     });
   }
 
+  window.foundGoal = (goal) => {
+    if (preference === 'accepted' && metrikaStarted && typeof window.ym === 'function') {
+      try {
+        window.ym(counterId, 'reachGoal', goal);
+      } catch {
+        // Analytics must not interrupt site interactions.
+      }
+    }
+  };
+
+  document.addEventListener('click', (event) => {
+    const link = event.target.closest('a[data-goal]');
+    if (link) window.foundGoal(link.dataset.goal);
+  });
+
+  document.querySelectorAll('.faq-questions details').forEach((details) => {
+    details.addEventListener('toggle', () => {
+      if (details.open && !details.hasAttribute('data-closing')) window.foundGoal('faq_open');
+    });
+  });
+
+  document.querySelector('.signup-form')?.addEventListener('focusin', (event) => {
+    if (event.target.matches('input[name="name"], input[name="email"]')) {
+      if (preference === 'accepted' && metrikaStarted && !event.currentTarget.dataset.goalStarted) {
+        event.currentTarget.dataset.goalStarted = 'true';
+        window.foundGoal('signup_start');
+      }
+    }
+  });
+
+  const lastPassport = document.querySelector('.passport-page:last-child');
+  if (lastPassport && 'IntersectionObserver' in window) {
+    const observer = new IntersectionObserver(([entry]) => {
+      if (entry.isIntersecting && preference === 'accepted' && metrikaStarted) {
+        window.foundGoal('passports_complete');
+        observer.disconnect();
+      }
+    }, { threshold: 0.6 });
+    observer.observe(lastPassport);
+  }
+
   const notice = document.createElement('aside');
   notice.className = 'analytics-notice';
   notice.setAttribute('aria-label', 'Уведомление об аналитике сайта');

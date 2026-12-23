@@ -64,6 +64,7 @@ if ('IntersectionObserver' in window) {
       if (!response.ok) throw new Error('Submission failed');
       signupForm.reset();
       signupStatus.textContent = 'Спасибо! Заявка отправлена.';
+      window.foundGoal?.('signup_success');
     } catch {
       signupStatus.textContent = 'Не удалось отправить заявку. Попробуй ещё раз.';
     } finally {

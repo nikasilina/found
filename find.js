@@ -106,6 +106,7 @@
     cardImage.src = item.dataset.card;
     cardImage.alt = item.getAttribute('aria-label');
     card.showModal();
+    window.foundGoal?.('product_open');
 
     const gutter = 16;
     const left = itemBounds.left + (itemBounds.width - card.offsetWidth) / 2;
