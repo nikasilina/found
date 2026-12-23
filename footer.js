@@ -35,9 +35,9 @@ if ('IntersectionObserver' in window) {
 
   signupButton.disabled = false;
   signupName.addEventListener('input', () => signupName.setCustomValidity(''));
-  signupForm.addEventListener('submit', (event) => {
+  signupForm.addEventListener('submit', async (event) => {
     event.preventDefault();
-    if (!signupForm.reportValidity() || !signupConsent.checked) return;
+    if (signupButton.disabled || !signupForm.reportValidity() || !signupConsent.checked) return;
     const name = signupName.value.trim();
     if (!name) {
       signupName.setCustomValidity('Укажи своё имя.');
@@ -45,18 +45,35 @@ if ('IntersectionObserver' in window) {
       return;
     }
 
+    const data = new FormData(signupForm);
+    data.set('name', name);
+    data.set('email', signupEmail.value.trim());
+    data.set('consent', 'Да');
+    data.set('consentAt', new Date().toISOString());
+    const buttonLabel = signupButton.textContent;
+    signupButton.disabled = true;
+    signupButton.textContent = 'Отправляем…';
+    signupStatus.textContent = '';
+
     try {
-      localStorage.setItem(storageKey, JSON.stringify({ name, email: signupEmail.value.trim(), consentAt: new Date().toISOString() }));
-      signupStatus.textContent = 'Данные сохранены в этом браузере.';
-      signupDelete.hidden = false;
+      const response = await fetch(signupForm.action, {
+        method: 'POST',
+        body: data,
+        headers: { Accept: 'application/json' }
+      });
+      if (!response.ok) throw new Error('Submission failed');
+      signupForm.reset();
+      signupStatus.textContent = 'Спасибо! Заявка отправлена.';
     } catch {
-      signupStatus.textContent = 'Сохранение в этом браузере недоступно.';
+      signupStatus.textContent = 'Не удалось отправить заявку. Попробуй ещё раз.';
+    } finally {
+      signupButton.disabled = false;
+      signupButton.textContent = buttonLabel;
     }
   });
   signupDelete.addEventListener('click', () => {
     try {
       localStorage.removeItem(storageKey);
-      signupForm.reset();
       signupDelete.hidden = true;
       signupStatus.textContent = 'Сохранённые данные удалены.';
     } catch {

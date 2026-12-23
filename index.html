@@ -13,21 +13,9 @@
   <script src="passports.js" defer></script>
   <script src="footer.js" defer></script>
   <script src="faq.js" defer></script>
-  <!-- Yandex.Metrika counter -->
-  <script type="text/javascript">
-    (function(m,e,t,r,i,k,a){
-        m[i]=m[i]||function(){(m[i].a=m[i].a||[]).push(arguments)};
-        m[i].l=1*new Date();
-        for (var j = 0; j < document.scripts.length; j++) {if (document.scripts[j].src === r) { return; }}
-        k=e.createElement(t),a=e.getElementsByTagName(t)[0],k.async=1,k.src=r,a.parentNode.insertBefore(k,a)
-    })(window, document,'script','https://mc.yandex.ru/metrika/tag.js?id=115218076', 'ym');
-
-    ym(115218076, 'init', {ssr:true, webvisor:true, clickmap:true, ecommerce:"dataLayer", referrer: document.referrer, url: location.href, accurateTrackBounce:true, trackLinks:true});
-  </script>
-  <!-- /Yandex.Metrika counter -->
+  <script src="analytics.js" defer></script>
 </head>
 <body>
-  <noscript><div><img src="https://mc.yandex.ru/watch/115218076" style="position:absolute; left:-9999px;" alt="" /></div></noscript>
   <svg width="0" height="0" aria-hidden="true" style="position:absolute">
     <defs>
       <filter id="found-ink-tone" color-interpolation-filters="sRGB">
@@ -254,7 +242,7 @@
         <h2 id="signup-title" aria-label="Будь среди первых"><span class="headline-letter" style="--key: 0" aria-hidden="true">Б</span><span class="headline-letter" style="--key: 1" aria-hidden="true">у</span><span class="headline-letter" style="--key: 2" aria-hidden="true">д</span><span class="headline-letter" style="--key: 3" aria-hidden="true">ь</span><span class="headline-letter" style="--key: 4" aria-hidden="true">&nbsp;</span><span class="headline-letter" style="--key: 5" aria-hidden="true">с</span><span class="headline-letter" style="--key: 6" aria-hidden="true">р</span><span class="headline-letter" style="--key: 7" aria-hidden="true">е</span><span class="headline-letter" style="--key: 8" aria-hidden="true">д</span><span class="headline-letter" style="--key: 9" aria-hidden="true">и</span><span class="headline-letter" style="--key: 10" aria-hidden="true">&nbsp;</span><span class="headline-letter" style="--key: 11" aria-hidden="true">п</span><span class="headline-letter" style="--key: 12" aria-hidden="true">е</span><span class="headline-letter" style="--key: 13" aria-hidden="true">р</span><span class="headline-letter" style="--key: 14" aria-hidden="true">в</span><span class="headline-letter" style="--key: 15" aria-hidden="true">ы</span><span class="headline-letter" style="--key: 16" aria-hidden="true">х</span></h2>
         <p>Found скоро появится. Оставь свои данные, чтобы первой узнать о&nbsp;запуске платформы и&nbsp;получить ранний доступ к&nbsp;приложению.</p>
       </div>
-      <form class="signup-form">
+      <form class="signup-form" action="https://formspree.io/f/xoewpnea" method="post">
         <input class="ym-disable-keys" name="name" aria-label="Ваше имя" placeholder="Ваше имя" autocomplete="name" required maxlength="120">
         <input class="ym-disable-keys" name="email" type="email" aria-label="Электронная почта" placeholder="Электронная почта" autocomplete="email" required maxlength="254">
         <div class="signup-privacy">
@@ -263,6 +251,7 @@
             <span>Я даю <a href="consent.html">согласие на&nbsp;обработку персональных данных</a></span>
           </label>
           <a class="signup-policy" href="privacy.html">Политика конфиденциальности</a>
+          <span class="signup-demo">Учебная форма. Используй вымышленные данные.</span>
         </div>
         <button type="submit" disabled>Хочу в&nbsp;Found</button>
         <p class="signup-status" role="status"></p>
