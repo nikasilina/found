@@ -98,6 +98,7 @@ a:focus-visible { outline: 2px solid currentColor; outline-offset: 5px; }
   max-width: 20.25em;
   margin: 0 auto 1.45rem;
   line-height: 1.32;
+  translate: 0 3px;
 }
 .cta {
   display: grid;
@@ -470,6 +471,7 @@ a:focus-visible { outline: 2px solid currentColor; outline-offset: 5px; }
 .footer-year {
   display: block;
   width: 100%;
+  translate: 0 10px;
   fill: var(--ink);
   font: normal 380px/1 var(--serif);
   pointer-events: none;
@@ -552,7 +554,6 @@ a:focus-visible { outline: 2px solid currentColor; outline-offset: 5px; }
     translate: -50% -50%;
     text-align: center;
     visibility: hidden;
-    font-size: clamp(29px, 3.47vw, 50px);
   }
   .about-copy h2.is-in-sidebar, #find-title.is-in-sidebar { visibility: visible; }
   .about-copy p {
@@ -606,7 +607,6 @@ a:focus-visible { outline: 2px solid currentColor; outline-offset: 5px; }
     visibility: hidden;
   }
   .passports-copy.is-in-sidebar { visibility: visible; }
-  .passports-copy h2 { font-size: clamp(1.75rem, 3.2vw, 3.5rem); }
   .passport-page > img, .passport-sheet { width: min(57%, 54svh, 34rem); }
 }
 @media (prefers-reduced-motion: reduce) {
@@ -883,7 +883,6 @@ a:focus-visible { outline: 2px solid currentColor; outline-offset: 5px; }
 }
 .signup-form button:hover { background: var(--paper); color: var(--ink); border-color: var(--ink); }
 .signup-form button:disabled { opacity: 0.65; }
-.signup-demo { font-size: 0.9em; }
 .signup-status:not(:empty) { animation: signup-status-appear 300ms ease both; }
 @keyframes signup-status-appear { from { opacity: 0; transform: translateY(4px); } to { opacity: 1; transform: translateY(0); } }
 @media (prefers-reduced-motion: reduce) { .signup-status:not(:empty) { animation: none; } }
@@ -913,7 +912,7 @@ a:focus-visible { outline: 2px solid currentColor; outline-offset: 5px; }
 .intro-copy #title { margin-bottom: var(--sidebar-description-gap); }
 .passport-descriptions, .signup-copy p { margin-top: var(--sidebar-description-gap); }
 :is(.intro-copy p, .passport-descriptions p, .signup-copy p) {
-  text-align: left;
+  text-align: center;
   text-wrap: balance;
   line-height: 1.37;
 }
@@ -998,6 +997,10 @@ a:focus-visible { outline: 2px solid currentColor; outline-offset: 5px; }
 }
 
 @media (min-width: 741px) {
+  :is(#about-title, #find-title, #passports-title, #faq-title, #signup-title) {
+    font-size: clamp(29px, 3.48vw, 50px);
+  }
+
   :is(.signup-copy h2, .passports-copy h2) {
     position: relative;
     left: 50%;
@@ -1005,7 +1008,6 @@ a:focus-visible { outline: 2px solid currentColor; outline-offset: 5px; }
     max-width: calc(100vw / 3 - 2rem);
     margin-inline: 0;
     translate: -50% 0;
-    font-size: clamp(1.75rem, 3vw, 3.25rem);
   }
 }
 
@@ -1016,18 +1018,10 @@ a:focus-visible { outline: 2px solid currentColor; outline-offset: 5px; }
     width: var(--description-width, 100%);
     margin-inline: 0;
     transform: translateX(-50%);
-    text-align: left;
-    text-align-last: auto;
   }
-}
-
-@media (min-width: 741px) {
   .passport-descriptions {
-    left: calc((100% - var(--description-width, 100%)) / 2);
     width: calc(var(--description-width, 100%) + 15px);
-    transform: none;
   }
-  .passport-descriptions p { text-wrap: pretty; }
 }
 
 @media (prefers-reduced-motion: no-preference) {
@@ -1209,7 +1203,7 @@ a:focus-visible { outline: 2px solid currentColor; outline-offset: 5px; }
   .site-header nav {
     width: 61%;
     gap: 0.5rem;
-    font-size: 12px;
+    font-size: 14px;
   }
 
   .hero { display: block; min-height: 0; }
@@ -1230,7 +1224,7 @@ a:focus-visible { outline: 2px solid currentColor; outline-offset: 5px; }
     text-wrap: pretty;
     margin: 0 0 15px;
   }
-  .cta { font-size: 12px; min-height: 42px; }
+  .cta { font-size: 14px; min-height: 42px; }
   .showcase {
     min-height: 100svh;
     padding: 0;
@@ -1261,7 +1255,7 @@ a:focus-visible { outline: 2px solid currentColor; outline-offset: 5px; }
   .about-copy p {
     max-width: none;
     margin: 15px 0 0;
-    font-size: 12px;
+    font-size: 15px;
     line-height: 1.37;
     text-align: center;
     text-wrap: balance;
@@ -1342,7 +1336,7 @@ a:focus-visible { outline: 2px solid currentColor; outline-offset: 5px; }
     margin: 0;
     pointer-events: none;
   }
-  .passport-descriptions p { font-size: 12px; line-height: 1.37; text-align: left; }
+  .passport-descriptions p { font-size: 15px; line-height: 1.37; }
   .passport-backdrop-photo { display: none; }
   .faq {
     min-height: max(100svh, calc(100vw * 852 / 393));
@@ -1354,8 +1348,8 @@ a:focus-visible { outline: 2px solid currentColor; outline-offset: 5px; }
   .faq::before { display: none; }
   #faq-title { margin-bottom: 30px; text-align: center; }
   .faq-questions { gap: 18px; }
-  .faq-questions summary { min-height: 60px; padding: 14px 36px 14px 15px; font-size: 12px; }
-  .faq-questions details p { font-size: 12px; padding: 0 15px 14px; }
+  .faq-questions summary { min-height: 60px; padding: 14px 36px 14px 15px; font-size: 15px; }
+  .faq-questions details p { font-size: 15px; padding: 0 15px 14px; }
   .faq-stickers > span { width: 36px; }
 
   .signup {
@@ -1365,12 +1359,14 @@ a:focus-visible { outline: 2px solid currentColor; outline-offset: 5px; }
     grid-template-rows: auto 1fr auto;
   }
   .signup-copy { width: 82%; margin: 0 auto; }
-  .signup-copy p { font-size: 12px; line-height: 1.37; }
+  .signup-copy p { font-size: 15px; line-height: 1.37; }
   .signup-form { width: 82%; gap: 16px; font-size: 12px; padding: 0.5rem 0; }
+  .signup-form input:is([name="name"], [name="email"]) { font-size: 15px; }
   .signup-privacy { font-size: 12px; }
   .signup-form button { margin-top: 0; }
+  .signup-consent, .signup-form button[type="submit"] { font-size: 14px; }
   .footer-top { min-height: 200px; padding: 1.75rem 6%; }
-  .footer-links { font-size: 12px; }
+  .footer-links { font-size: 15px; }
   .footer-top .brand { width: 48px; }
 }
 
@@ -1418,7 +1414,6 @@ a:focus-visible { outline: 2px solid currentColor; outline-offset: 5px; }
   .intro-copy p, .signup-copy p {
     width: 100%;
     max-width: none;
-    text-align: left;
     text-wrap: pretty;
     letter-spacing: 0;
   }
@@ -1451,6 +1446,7 @@ a:focus-visible { outline: 2px solid currentColor; outline-offset: 5px; }
 @media (max-width: 740px) {
   .intro-copy p {
     width: calc(100% + 12px);
+    margin-inline: -6px;
     text-wrap: wrap;
     font-size: 15px;
   }
