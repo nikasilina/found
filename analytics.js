@@ -93,7 +93,8 @@
       <button class="analytics-accept" type="button">Согласен</button>
     </div>
   `;
-  notice.hidden = true;
+  const isReload = performance.getEntriesByType('navigation')[0]?.type === 'reload';
+  notice.hidden = !isReload && (preference === 'accepted' || preference === 'declined');
   document.body.append(notice);
 
   function chooseAnalytics(accepted) {
@@ -126,7 +127,5 @@
 
   if (preference === 'accepted') {
     startMetrika();
-  } else if (preference !== 'declined') {
-    notice.hidden = false;
   }
 }
